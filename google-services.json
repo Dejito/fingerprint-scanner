@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "929555392396",
+    "project_id": "waxedscanner",
+    "storage_bucket": "waxedscanner.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:929555392396:android:c95a5f47dfd415fadc58a9",
+        "android_client_info": {
+          "package_name": "com.mobile.waxedscannerpoc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI1K3p9wr2jiKi0X91KkLnmL7mw43korM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
